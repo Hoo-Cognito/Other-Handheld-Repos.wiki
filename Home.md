@@ -30,3 +30,7 @@ https://github.com/shauninman/MinUI/releases
 Sleeve
 https://www.amazon.com/gp/product/B08L4YLCGV/
 
+STL files
+Grips - https://www.printables.com/model/881954-trimui-smart-pro-detachable-comfort-grip
+
+Hardcase - https://www.printables.com/model/881974-trimui-smart-pro-hardshell-magnetic-case/files
