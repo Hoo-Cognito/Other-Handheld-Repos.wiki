@@ -21,6 +21,12 @@ https://github.com/kloptops/TRIMUI_EX
 Knulli CFW
 https://github.com/knulli-cfw/distribution/releases/tag/20240517
 
+Tomato OS
+https://drive.google.com/drive/folders/17sUOsVmpbhvQIWcygJPnX4aw87CP2Sc0
+
+MinUI
+https://github.com/shauninman/MinUI/releases
+
 Sleeve
 https://www.amazon.com/gp/product/B08L4YLCGV/
 
