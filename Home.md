@@ -3,6 +3,9 @@ Welcome to the Trimui-Smart-Pro wiki!
 New FM and sd base files
 https://www.reddit.com/r/trimui/comments/1cz1l1v/so_how_soon_before_we_get_105_for_the_pro/?share_id=3h4J_e-Vxrq9u6lOgeaof
 
+Setup guide
+https://joeysretrohandhelds.com/guides/trimui-smart-pro-setup-guide/
+
 Ten Levels Noir Theme
 https://drive.google.com/file/d/1ePGaDJJ4XcLpUJ8toyo1553HuslARGUP/
 
