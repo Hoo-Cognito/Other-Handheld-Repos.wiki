@@ -1,0 +1,23 @@
+Welcome to the Trimui-Smart-Pro wiki!
+
+New FM and sd base files
+https://www.reddit.com/r/trimui/comments/1cz1l1v/so_how_soon_before_we_get_105_for_the_pro/?share_id=3h4J_e-Vxrq9u6lOgeaof
+
+Ten Levels Noir Theme
+https://drive.google.com/file/d/1ePGaDJJ4XcLpUJ8toyo1553HuslARGUP/
+
+Synchting 
+https://github.com/veckia9x/Trimui-X/releases/tag/0.4.1
+
+App collection by Schmurtz
+https://github.com/schmurtzm/TrimUI-Smart-Pro
+
+Portmaster
+https://github.com/kloptops/TRIMUI_EX
+
+Knulli CFW
+https://github.com/knulli-cfw/distribution/releases/tag/20240517
+
+Sleeve
+https://www.amazon.com/gp/product/B08L4YLCGV/
+
