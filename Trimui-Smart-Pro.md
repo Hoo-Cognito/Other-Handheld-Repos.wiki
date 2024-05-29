@@ -13,10 +13,7 @@ Synchting
 https://github.com/veckia9x/Trimui-X/releases/tag/0.4.1
 
 App collection by Schmurtz
-https://github.com/schmurtzm/TrimUI-Smart-Pro
-
-Resume at boot by Schmurtz 
-https://github.com/schmurtzm/TrimUI-Smart-Pro/tree/main/ResumeAtBoot
+https://github.com/schmurtzm/TrimUI-Smart-Pro/tree/main
 
 Portmaster
 https://github.com/kloptops/TRIMUI_EX
