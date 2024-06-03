@@ -24,6 +24,9 @@ https://github.com/knulli-cfw/distribution/releases/tag/20240517
 Tomato OS
 https://drive.google.com/drive/folders/17sUOsVmpbhvQIWcygJPnX4aw87CP2Sc0
 
+CrossMix OS
+https://github.com/cizia64/CrossMix-OS/releases/
+
 MinUI
 https://github.com/shauninman/MinUI/releases
 
