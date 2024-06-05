@@ -10,3 +10,6 @@ Guide on etc. - https://retrogamecorps.com/2023/10/27/powkiddy-rgb30-starter-gui
 Glass protector - https://www.amazon.com/dp/B0CHFH41T5
 
 Theme wrapper - https://github.com/Yarkiebrown/es-theme-Wrappers-Delight-RGB30/releases/tag/V1.0
+
+Bezels - https://github.com/gonejack/rgb30
+
