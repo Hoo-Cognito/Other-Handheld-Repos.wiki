@@ -37,3 +37,9 @@ STL files
 Grips - https://www.printables.com/model/881954-trimui-smart-pro-detachable-comfort-grip
 
 Hardcase - https://www.printables.com/model/881974-trimui-smart-pro-hardshell-magnetic-case/files
+
+Stick covers - 
+https://www.aliexpress.com/item/1005006870846443.html
+https://www.aliexpress.us/item/3256806166859570.html
+
+Screen Protector - https://www.aliexpress.us/item/3256806615078319.html
