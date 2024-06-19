@@ -14,7 +14,7 @@ Guide on etc. - https://retrogamecorps.com/2023/10/27/powkiddy-rgb30-starter-gui
 Parts for upgrades
 -
 
-Vibrator motor for RGB30 (10x3mm) - https://www.amazon.com/dp/B07L5V5GYG ; https://www.aliexpress.us/item/3256805400597234.html
+Haptic "Vibrator" motor for RGB30 (10x3mm) - https://www.amazon.com/dp/B07L5V5GYG ; https://www.aliexpress.us/item/3256805400597234.html
 
 Speakers (1524 1w8r) - https://www.aliexpress.us/item/3256804915693749.html
 
