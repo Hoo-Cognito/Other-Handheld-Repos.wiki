@@ -1,10 +1,24 @@
-Welcome to the Trimui-Smart-Pro repo!
+OS/UI/CFW:
+Knulli CFW
+https://github.com/knulli-cfw/distribution/releases/tag/20240517
+
+Tomato OS
+https://drive.google.com/drive/folders/17sUOsVmpbhvQIWcygJPnX4aw87CP2Sc0
+
+CrossMix OS
+https://github.com/cizia64/CrossMix-OS/releases/
+
+MinUI
+https://github.com/shauninman/MinUI/releases
 
 New FM and sd base files
 https://www.reddit.com/r/trimui/comments/1cz1l1v/so_how_soon_before_we_get_105_for_the_pro/?share_id=3h4J_e-Vxrq9u6lOgeaof
 
 Setup guide
 https://joeysretrohandhelds.com/guides/trimui-smart-pro-setup-guide/
+
+Software
+-
 
 Ten Levels Noir Theme
 https://drive.google.com/file/d/1ePGaDJJ4XcLpUJ8toyo1553HuslARGUP/
@@ -18,17 +32,8 @@ https://github.com/schmurtzm/TrimUI-Smart-Pro/tree/main
 Portmaster
 https://github.com/kloptops/TRIMUI_EX
 
-Knulli CFW
-https://github.com/knulli-cfw/distribution/releases/tag/20240517
-
-Tomato OS
-https://drive.google.com/drive/folders/17sUOsVmpbhvQIWcygJPnX4aw87CP2Sc0
-
-CrossMix OS
-https://github.com/cizia64/CrossMix-OS/releases/
-
-MinUI
-https://github.com/shauninman/MinUI/releases
+Accessoires
+-
 
 Sleeve
 https://www.amazon.com/gp/product/B08L4YLCGV/
