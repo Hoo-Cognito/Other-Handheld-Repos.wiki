@@ -6,8 +6,8 @@ OS/UI
 - RA30 RetroArch overhaul
 https://github.com/jimgraygit/ra30
 
-- BTN beta
-https://github.com/Rparadise-Team/BTN/releases/tag/BTN_BETA1
+- BTN
+https://github.com/Rparadise-Team/BTN/releases/
 
 - Spruce
 https://github.com/tenlevels/spruce
