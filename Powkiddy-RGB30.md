@@ -21,7 +21,8 @@ LED PCB - https://ocelo465.booth.pm/items/5577578
 RG350M Membrane and d-pad (conductive plastic, write in comment for order)
 https://www.aliexpress.us/item/3256806487753906.html
 
-Glass protector - https://www.amazon.com/dp/B0CHFH41T5 - https://www.aliexpress.us/item/3256806094282822.html
+K-Silver Hall joycons - https://www.aliexpress.com/item/3256806311943893.html
+
 
 Software
 -
@@ -34,3 +35,5 @@ Accessoires
 -
 
 Case https://www.printables.com/model/772941-powkiddy-rgb30-reversable-grip-case/files
+
+Glass protector - https://www.amazon.com/dp/B0CHFH41T5 - https://www.aliexpress.us/item/3256806094282822.html
