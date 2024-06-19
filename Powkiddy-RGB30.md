@@ -1,11 +1,13 @@
 OS/UI/CFW
 -
 
-ArkOS wiki - https://github.com/christianhaitian/arkos/wiki ; https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information 
+- ArkOS - https://github.com/christianhaitian/arkos/releases
+
+- Rocknix (fork and improvement of JellyOS) - https://github.com/ROCKNIX/distribution/releases
+
+- Knulli - https://github.com/knulli-cfw/distribution
+
 - Guide https://retrogamecorps.com/2020/11/15/arkos-rg351p-guide/
-
-Rocknix (fork and improvement of JellyOS) - https://github.com/ROCKNIX/distribution/releases
-
 Guide on etc. - https://retrogamecorps.com/2023/10/27/powkiddy-rgb30-starter-guide/#ArkOS
 
 
