@@ -5,7 +5,7 @@ OS/UI/CFW
 
 - Rocknix (fork and improvement of JellyOS) - https://github.com/ROCKNIX/distribution/releases
 
-- Knulli - https://github.com/knulli-cfw/distribution
+- Knulli - https://github.com/knulli-cfw/distribution/releases
 
 - Guide https://retrogamecorps.com/2020/11/15/arkos-rg351p-guide/
 Guide on etc. - https://retrogamecorps.com/2023/10/27/powkiddy-rgb30-starter-guide/#ArkOS
