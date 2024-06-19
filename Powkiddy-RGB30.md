@@ -1,4 +1,4 @@
-OS/UI/CFW:
+OS/UI/CFW
 -
 
 ArkOS wiki - https://github.com/christianhaitian/arkos/wiki ; https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information 
@@ -9,7 +9,7 @@ Rocknix (fork and improvement of JellyOS) - https://github.com/ROCKNIX/distribut
 Guide on etc. - https://retrogamecorps.com/2023/10/27/powkiddy-rgb30-starter-guide/#ArkOS
 
 
-Parts for upgrades:
+Parts for upgrades
 -
 
 Vibrator motor for RGB30 (10x3mm) - https://www.amazon.com/dp/B07L5V5GYG ; https://www.aliexpress.us/item/3256805400597234.html
