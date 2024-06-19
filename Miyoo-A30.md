@@ -5,7 +5,7 @@ OS/UI
 -
 - RA30 RetroArch overhaul
 https://github.com/jimgraygit/ra30
-fork'ish...- Spruce
+- Spruce (Fork'ish of RA30)
 https://github.com/tenlevels/spruce
 - BTN
 https://github.com/Rparadise-Team/BTN/releases/
