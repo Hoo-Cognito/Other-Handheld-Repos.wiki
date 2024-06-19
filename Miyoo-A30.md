@@ -37,3 +37,5 @@ Tips/ Tricks and more...
 - Music Player @Ninoh-Fox https://github.com/Ninoh-FOX/GMU_miyoo_a30
 
 - Metal shell www.retrocn.com - https://discord.com/channels/1122515071101309009/1236125116669366363
+
+- Glass protection https://www.aliexpress.com/item/1005006966172976.html
