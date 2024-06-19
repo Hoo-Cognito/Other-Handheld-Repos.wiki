@@ -16,6 +16,8 @@ Vibrator motor for RGB30 (10x3mm) - https://www.amazon.com/dp/B07L5V5GYG ; https
 
 Speakers (1524 1w8r) - https://www.aliexpress.us/item/3256804915693749.html
 
+LED PCB - https://ocelo465.booth.pm/items/5577578
+
 RG350M Membrane and d-pad (conductive plastic, write in comment for order)
 https://www.aliexpress.us/item/3256806487753906.html
 
