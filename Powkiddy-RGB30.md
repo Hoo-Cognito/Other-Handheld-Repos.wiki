@@ -5,7 +5,7 @@ OS/UI/CFW
 
 - Rocknix (fork and improvement of JellyOS) - https://github.com/ROCKNIX/distribution/releases
 
-- Mentioned WIP (work in Progress) Knulli - https://github.com/knulli-cfw/distribution/releases
+- Mentioned (work in Progress?) Knulli - https://github.com/knulli-cfw/distribution/releases
 
 - Guide https://retrogamecorps.com/2020/11/15/arkos-rg351p-guide/
 Guide on etc. - https://retrogamecorps.com/2023/10/27/powkiddy-rgb30-starter-guide/#ArkOS
@@ -14,7 +14,7 @@ Guide on etc. - https://retrogamecorps.com/2023/10/27/powkiddy-rgb30-starter-gui
 Parts for upgrades
 -
 
-Haptic "Vibration" motor for RGB30 (10x3mm) (ArkOS) - https://www.amazon.com/dp/B07L5V5GYG ; https://www.aliexpress.us/item/3256805400597234.html
+Haptic "Vibration" motor for RGB30 (10x3mm) (ArkOS only) - https://www.amazon.com/dp/B07L5V5GYG ; https://www.aliexpress.us/item/3256805400597234.html
 
 Speakers (1524 1w8r) - https://www.aliexpress.us/item/3256804915693749.html
 
