@@ -1,4 +1,4 @@
-OS/UI/CFW:
+OS/UI/CFW
 -
 
 Knulli CFW
