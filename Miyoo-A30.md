@@ -4,9 +4,9 @@ https://www.aliexpress.us/item/3256806688793058.html
 OS/UI
 -
 - RA30 RetroArch overhaul
-https://github.com/jimgraygit/ra30
+https://github.com/jimgraygit/ra30/releases/
 - Spruce (Fork'ish of RA30)
-https://github.com/tenlevels/spruce
+https://github.com/tenlevels/spruce/releases/
 - BTN
 https://github.com/Rparadise-Team/BTN/releases/
 
