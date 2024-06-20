@@ -7,7 +7,7 @@ OS/UI/CFW
 
 - Mentioned (work in Progress?) Knulli - https://github.com/knulli-cfw/distribution/releases
 
-- Guide https://retrogamecorps.com/2020/11/15/arkos-rg351p-guide/
+- Guide - https://retrogamecorps.com/2020/11/15/arkos-rg351p-guide/
 Guide on etc. - https://retrogamecorps.com/2023/10/27/powkiddy-rgb30-starter-guide/#ArkOS
 
 
@@ -20,8 +20,7 @@ Speakers (1524 1w8r) - https://www.aliexpress.us/item/3256804915693749.html
 
 LED PCB - https://ocelo465.booth.pm/items/5577578
 
-RG350M Membrane and d-pad (conductive plastic, write in comment for order)
-https://www.aliexpress.us/item/3256806487753906.html
+RG350M Membrane and d-pad (conductive plastic, write in comment for order) - https://www.aliexpress.us/item/3256806487753906.html
 
 K-Silver Hall joycons - https://www.aliexpress.com/item/3256806311943893.html
 
@@ -36,6 +35,6 @@ Bezels - https://github.com/gonejack/rgb30
 Accessoires
 -
 
-Case https://www.printables.com/model/772941-powkiddy-rgb30-reversable-grip-case/files
+Case - https://www.printables.com/model/772941-powkiddy-rgb30-reversable-grip-case/files
 
 Glass protector - https://www.amazon.com/dp/B0CHFH41T5 - https://www.aliexpress.us/item/3256806094282822.html
