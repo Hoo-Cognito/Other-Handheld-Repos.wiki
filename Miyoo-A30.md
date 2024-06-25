@@ -18,7 +18,7 @@ Direct Links: (Their site is slow)
 - Miyoo A30 - https://mega.nz/folder/EXlCQRxK#ClK1FZKtMhUqArx3oWUlBA
 - Miyoo A30 FM - https://mega.nz/folder/oOE1RIRK#ny8vRYs_9YOzIdirhWGYTg
 
-Alternative link: New Firmware "0427" and SD files "0501". No Roms, added some apps. https://www.swisstransfer.com/d/3ee7640d-84bc-45de-ba26-5309e7631193
+Alternative link: New Firmware "0427" and SD files "0501". No Roms, added some apps. [EXPIRED](https://www.swisstransfer.com/d/3ee7640d-84bc-45de-ba26-5309e7631193)
 
 Tips/ Tricks and more...
 -
