@@ -37,6 +37,9 @@ https://github.com/schmurtzm/TrimUI-Smart-Pro/tree/main
 Portmaster -
 https://github.com/kloptops/TRIMUI_EX
 
+Kiwi addon -
+https://github.com/dokoma/kiwi
+
 Accessoires
 -
 
