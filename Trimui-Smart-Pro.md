@@ -43,6 +43,9 @@ https://github.com/kloptops/TRIMUI_EX
 Kiwi addon -
 https://github.com/dokoma/kiwi
 
+Godot port -
+https://github.com/ogregorio/trimui-tsp-godot-port
+
 Accessoires
 -
 
