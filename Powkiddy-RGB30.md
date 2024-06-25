@@ -30,6 +30,8 @@ Software
 
 Theme wrapper - https://github.com/Yarkiebrown/es-theme-Wrappers-Delight-RGB30/releases/tag/V1.0
 
+Themme (miniUI style) - https://github.com/Vidnez/MinUArk
+
 Bezels - https://github.com/gonejack/rgb30
 
 Accessoires
