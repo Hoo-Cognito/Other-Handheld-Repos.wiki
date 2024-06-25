@@ -25,6 +25,9 @@ Software
 Ten Levels Noir Theme -
 https://drive.google.com/file/d/1ePGaDJJ4XcLpUJ8toyo1553HuslARGUP/
 
+PSP compability list - 
+https://docs.google.com/spreadsheets/d/1fYv-rpOha_mvVn6-urlHKZh6sDM61J0YdCViFve0xH0/edit?gid=0#gid=0
+
 Synchting -
 https://github.com/veckia9x/Trimui-X/releases/tag/0.4.1
 
