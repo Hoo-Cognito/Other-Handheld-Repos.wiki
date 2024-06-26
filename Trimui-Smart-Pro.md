@@ -34,6 +34,9 @@ https://docs.google.com/spreadsheets/d/1fYv-rpOha_mvVn6-urlHKZh6sDM61J0YdCViFve0
 N64 compability list -
 https://docs.google.com/spreadsheets/d/19Q8hlohoAv1tmU7egPgluUMTvC9Bn1ypywFfA8kh9n4/edit?gid=0#gid=0
 
+Power mode review - 
+https://docs.google.com/spreadsheets/d/1sj-k6Cx-qYw9puGz7vBtagcGfRaTpB09N-dZI-bk7xA/edit?gid=0#gid=0
+
 Synchting -
 https://github.com/veckia9x/Trimui-X/releases/tag/0.4.1
 
