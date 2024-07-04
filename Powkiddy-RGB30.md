@@ -3,7 +3,7 @@ OS/UI/CFW
 
 - ArkOS - https://github.com/christianhaitian/arkos/releases
 
-- Rocknix (fork and improvement of JellyOS) - https://github.com/ROCKNIX/distribution/releases
+- Rocknix (fork and improvement of JellyOS) - https://github.com/ROCKNIX/distribution/releases/tag/20240702
 
 - Mentioned (work in Progress?) Knulli - https://github.com/knulli-cfw/distribution/releases
 
