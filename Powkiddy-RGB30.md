@@ -10,6 +10,8 @@ OS/UI/CFW
 - Guide - https://retrogamecorps.com/2020/11/15/arkos-rg351p-guide/
 Guide on etc. - https://retrogamecorps.com/2023/10/27/powkiddy-rgb30-starter-guide/#ArkOS
 
+- Guide on d-pad fix - https://vinitleedoes.notion.site/RGB30-D-Pad-Fix-Guide-8801cc1cb0fe4fc68163796651f591ab
+
 
 Parts for upgrades
 -
