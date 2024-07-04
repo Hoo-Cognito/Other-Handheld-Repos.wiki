@@ -43,6 +43,9 @@ https://docs.google.com/spreadsheets/d/1sj-k6Cx-qYw9puGz7vBtagcGfRaTpB09N-dZI-bk
 Synchting -
 https://github.com/veckia9x/Trimui-X/releases/tag/0.4.1
 
+Toolchain - 
+https://github.com/s0ckz/trimui-smart-pro-toolchain
+
 App collection by Schmurtz -
 https://github.com/schmurtzm/TrimUI-Smart-Pro/tree/main
 
