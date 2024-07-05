@@ -5,7 +5,7 @@ OS/UI
 -
 - RA30 RetroArch overhaul
 https://github.com/jimgraygit/ra30/releases/
--MinUI
+- MinUI
 https://github.com/shauninman/MinUI/releases
 - Spruce (Fork'ish of RA30)
 https://github.com/tenlevels/spruce/releases/
