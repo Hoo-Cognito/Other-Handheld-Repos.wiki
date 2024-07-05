@@ -7,7 +7,7 @@ OS/UI
 https://github.com/jimgraygit/ra30/releases/
 - MinUI
 https://github.com/shauninman/MinUI/releases
-- Spruce (Fork'ish of RA30)
+- Spruce
 https://github.com/tenlevels/spruce/releases/
 - BTN
 https://github.com/Rparadise-Team/BTN/releases/
