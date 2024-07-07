@@ -31,18 +31,6 @@ https://drive.google.com/file/d/1ePGaDJJ4XcLpUJ8toyo1553HuslARGUP/
 TSP optimization - 
 https://github.com/guiopen/tsp-optimization
 
-PSP compability list - 
-https://docs.google.com/spreadsheets/d/1fYv-rpOha_mvVn6-urlHKZh6sDM61J0YdCViFve0xH0/edit?gid=0#gid=0
-
-N64 compability list -
-https://docs.google.com/spreadsheets/d/19Q8hlohoAv1tmU7egPgluUMTvC9Bn1ypywFfA8kh9n4/edit?gid=0#gid=0
-
-Flycasst compability list -
-https://docs.google.com/spreadsheets/d/1eOp6ma-sbV4EfoVZY_z5ZRjj2b8nRfOk4xFI2a_l5wM/edit?gid=0#gid=0
-
-Power mode review - 
-https://docs.google.com/spreadsheets/d/1sj-k6Cx-qYw9puGz7vBtagcGfRaTpB09N-dZI-bk7xA/edit?gid=0#gid=0
-
 Synchting -
 https://github.com/veckia9x/Trimui-X/releases/tag/0.4.1
 
@@ -80,3 +68,22 @@ https://www.aliexpress.com/item/1005006870846443.html
 https://www.aliexpress.us/item/3256806166859570.html
 
 Screen Protector - https://www.aliexpress.us/item/3256806615078319.html
+
+Lists
+-
+
+
+PSP compability list - 
+https://docs.google.com/spreadsheets/d/1fYv-rpOha_mvVn6-urlHKZh6sDM61J0YdCViFve0xH0/edit?gid=0#gid=0
+
+N64 compability list -
+https://docs.google.com/spreadsheets/d/19Q8hlohoAv1tmU7egPgluUMTvC9Bn1ypywFfA8kh9n4/edit?gid=0#gid=0
+
+Flycasst compability list -
+https://docs.google.com/spreadsheets/d/1eOp6ma-sbV4EfoVZY_z5ZRjj2b8nRfOk4xFI2a_l5wM/edit?gid=0#gid=0
+
+System list -
+https://docs.google.com/spreadsheets/d/1sSi6PamSL6nHU3nORooms9AjNKYcoGGDZNJbUkF-sa0/edit?gid=0#gid=0
+
+Power mode review - 
+https://docs.google.com/spreadsheets/d/1sj-k6Cx-qYw9puGz7vBtagcGfRaTpB09N-dZI-bk7xA/edit?gid=0#gid=0
