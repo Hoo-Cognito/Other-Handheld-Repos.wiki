@@ -22,6 +22,9 @@ https://joeysretrohandhelds.com/guides/trimui-smart-pro-setup-guide/
 Software
 -
 
+Terminal -
+https://github.com/haoict/SimpleTerminal/releases/tag/1.4.0-trimui-smart-pro
+
 Ten Levels Noir Theme -
 https://drive.google.com/file/d/1ePGaDJJ4XcLpUJ8toyo1553HuslARGUP/
 
