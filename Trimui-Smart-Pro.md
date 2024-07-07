@@ -46,6 +46,9 @@ https://github.com/veckia9x/Trimui-X/releases/tag/0.4.1
 Toolchain - 
 https://github.com/s0ckz/trimui-smart-pro-toolchain
 
+Zerotier VPN - 
+https://github.com/ogregorio/zerotier-trimui-smart-pro
+
 App collection by Schmurtz -
 https://github.com/schmurtzm/TrimUI-Smart-Pro/tree/main
 
