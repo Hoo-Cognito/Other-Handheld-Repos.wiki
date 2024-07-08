@@ -31,7 +31,7 @@ Tips/ Tricks and more...
 
 - Neither Gulikit or K-silver Hall joysticks works in the A30
 
-- Apps, tools and games ported/ made by @Steward https://github.com/steward-fu/website/releases/tag/miyoo-a30
+- Apps, tools etc./ made by @Steward https://github.com/steward-fu/website/releases?q=a30&expanded=true
 
 - Music Player @Ninoh-Fox https://github.com/Ninoh-FOX/GMU_miyoo_a30
 
