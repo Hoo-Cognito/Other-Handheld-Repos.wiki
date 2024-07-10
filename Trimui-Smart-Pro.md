@@ -13,6 +13,9 @@ https://github.com/cizia64/CrossMix-OS/releases/
 MinUI -
 https://github.com/shauninman/MinUI/releases
 
+Firmware -
+https://github.com/trimui/firmware_smartpro
+
 New FM and sd base files -
 https://www.reddit.com/r/trimui/comments/1cz1l1v/so_how_soon_before_we_get_105_for_the_pro/?share_id=3h4J_e-Vxrq9u6lOgeaof
 
