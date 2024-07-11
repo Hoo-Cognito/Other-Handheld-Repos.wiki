@@ -22,6 +22,10 @@ Direct Links: (Their site is slow)
 
 Alternative link: New Firmware "0427" https://github.com/Hoo-Cognito/Other-Handheld-Repos/releases/tag/v.1.0
 
+Unbrick:
+https://github.com/steward-fu/website/releases/download/miyoo-a30/unbric_sd_image_20240402.7z
+Guide: Flash img to empty SD. Let it run its course. Screen will slowly be filled with static noise. Once done put clean FW img on formatted card and reflash FW.
+
 Tips/ Tricks and more...
 -
 
