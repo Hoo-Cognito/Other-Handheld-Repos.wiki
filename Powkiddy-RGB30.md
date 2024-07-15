@@ -16,9 +16,9 @@ Guide on etc. - https://retrogamecorps.com/2023/10/27/powkiddy-rgb30-starter-gui
 Parts for upgrades
 -
 
-Haptic "Vibration" motor for RGB30 (10x3mm) (ArkOS only) - https://www.amazon.com/dp/B07L5V5GYG ; https://www.aliexpress.us/item/3256805400597234.html
+Haptic "Vibration" motor for RGB30 (10x3mm) (ArkOS only) - https://www.amazon.com/dp/B07L5V5GYG ; https://www.aliexpress.us/item/3256805400597234.html - How to https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions---RGB30#q-how-do-i-add-and-enable-a-rumble-vibration-motor-to-my-unit
 
-Speakers (1524 1w8r) - https://www.aliexpress.us/item/3256804915693749.html
+Speakers (1524 1w8r) - https://www.aliexpress.us/item/3256804915693749.html - Oled https://www.aliexpress.us/item/3256805485422313.html
 
 LED PCB - https://ocelo465.booth.pm/items/5577578
 
@@ -34,12 +34,13 @@ Software
 
 Theme wrapper - https://github.com/Yarkiebrown/es-theme-Wrappers-Delight-RGB30/releases/tag/V1.0
 
-Themme (miniUI style) - https://github.com/Vidnez/MinUArk
+Theme (miniUI style) - https://github.com/Vidnez/MinUArk
 
 Syncthing - https://www.reddit.com/r/SBCGaming/comments/17cjs6c/yes_you_can_sync_your_rg353v_saves_with_arkos_as/?rdt=56104
 
 Bezels - https://github.com/gonejack/rgb30 - 
 https://github.com/gonejack/rgb30/tree/main/RGB30
+https://drive.google.com/drive/folders/12_xMTq8ua6frIfI55ckGIss8T_BRPc7k
 
 Accessoires
 -
