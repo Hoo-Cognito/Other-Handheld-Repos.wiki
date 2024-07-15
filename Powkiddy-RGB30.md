@@ -26,6 +26,8 @@ RG350M Membrane and d-pad (conductive plastic, write in comment for order) - htt
 
 K-Silver Hall joycons - https://www.aliexpress.com/item/3256806311943893.html
 
+Ginfull halls - https://www.aliexpress.us/item/3256806776594565.html
+
 
 Software
 -
