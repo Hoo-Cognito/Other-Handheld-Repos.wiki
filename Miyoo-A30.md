@@ -29,6 +29,8 @@ Guide: Flash img to empty SD. Let it run its course. Screen will slowly be fille
 Tips/ Tricks and more...
 -
 
+- Syncing saves https://www.reddit.com/r/MiyooMini/comments/1e3dov2/found_an_easy_way_to_sync_my_retroarch_saves_to/
+
 - D-pad and ABXY is interchangeable with previous Miyoo's (needs trimming of stem on the back. Sits too high/ tight.)
 
 - 353 membranes fit after cutting excess off
