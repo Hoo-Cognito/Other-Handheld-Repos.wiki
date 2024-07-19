@@ -88,6 +88,9 @@ https://docs.google.com/spreadsheets/d/19Q8hlohoAv1tmU7egPgluUMTvC9Bn1ypywFfA8kh
 Flycasst compability list -
 https://docs.google.com/spreadsheets/d/1eOp6ma-sbV4EfoVZY_z5ZRjj2b8nRfOk4xFI2a_l5wM/edit?gid=0#gid=0
 
+Portmaster compability list -
+https://docs.google.com/spreadsheets/d/1oCGa4lMDsZD4V7A559urMNcVzCZluptY8lyFmE45w5o/edit?gid=389157348#gid=389157348
+
 System list -
 https://docs.google.com/spreadsheets/d/1sSi6PamSL6nHU3nORooms9AjNKYcoGGDZNJbUkF-sa0/edit?gid=0#gid=0
 
