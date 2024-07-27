@@ -26,23 +26,30 @@ Unbrick:
 https://github.com/steward-fu/website/releases/download/miyoo-a30/unbric_sd_image_20240402.7z
 Guide: Flash img to empty SD. Let it run its course. Screen will slowly be filled with static noise. Once done put clean FW img on formatted card and reflash FW.
 
-Tips/ Tricks and more...
+
+Software
 -
-
-- Syncing saves https://www.reddit.com/r/MiyooMini/comments/1e3dov2/found_an_easy_way_to_sync_my_retroarch_saves_to/
-
-- D-pad and ABXY is interchangeable with previous Miyoo's (needs trimming of stem on the back. Sits too high/ tight.)
-
-- 353 membranes fit after cutting excess off
-
-- Neither Gulikit or K-silver Hall joysticks works in the A30
-
 - Apps, tools etc./ made by @Steward https://github.com/steward-fu/website/releases?q=a30&expanded=true
 
 - Music Player @Ninoh-Fox https://github.com/Ninoh-FOX/GMU_miyoo_a30
 
 - Pico-8 wrapper - https://github.com/Ninoh-FOX/Pico8-Miyoo-A30
 
+Mods and Accessoires
+-
+
+https://www.etsy.com/listing/1752805694/miyoo-a30-custom-front-plate
+https://www.etsy.com/listing/1750011040/miyoo-a30-micro-handheld-hardshell-case
+https://www.etsy.com/listing/1750520225/miyoo-a30-case-grip-2-in-1-3d-printed
+- Glass protection https://www.aliexpress.com/item/1005006966172976.html
 - Metal shell www.retrocn.com - https://discord.com/channels/1122515071101309009/1236125116669366363
 
-- Glass protection https://www.aliexpress.com/item/1005006966172976.html
+
+Tips/ Tricks and more...
+-
+
+- D-pad and ABXY is interchangeable with previous Miyoo's (needs trimming of stem on the back. Sits too high/ tight.)
+
+- 353 membranes fit after cutting excess off
+
+- Neither Gulikit or K-silver Hall joysticks works in the A30
