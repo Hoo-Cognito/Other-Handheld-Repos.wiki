@@ -20,7 +20,10 @@ Direct Links: (Their site is slow)
 - Miyoo A30 - https://mega.nz/folder/EXlCQRxK#ClK1FZKtMhUqArx3oWUlBA
 - Miyoo A30 FM - https://mega.nz/folder/oOE1RIRK#ny8vRYs_9YOzIdirhWGYTg
 
-Alternative link: New Firmware "0427" https://github.com/Hoo-Cognito/Other-Handheld-Repos/releases/tag/v.1.0
+Alternative link: 
+- [Miyoo A30 FW-0427](https://github.com/Hoo-Cognito/Other-Handheld-Repos/releases/download/v.1.0/Miyoo.A30.FW-0427.zip) First batch
+- [Miyoo A30 FW-0516](https://github.com/Hoo-Cognito/Other-Handheld-Repos/releases/download/v1.1/Miyoo.A30.FW-0516.zip) Second batch
+- [Miyoo A30 FW-0713](https://github.com/Hoo-Cognito/Other-Handheld-Repos/releases/download/v1.2/Miyoo.A30.FW-0713.zip) WiFi fix, newest FW
 
 Unbrick:
 https://github.com/steward-fu/website/releases/download/miyoo-a30/unbric_sd_image_20240402.7z
