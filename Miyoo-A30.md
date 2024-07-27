@@ -38,9 +38,9 @@ Software
 Mods and Accessoires
 -
 
-https://www.etsy.com/listing/1752805694/miyoo-a30-custom-front-plate
-https://www.etsy.com/listing/1750011040/miyoo-a30-micro-handheld-hardshell-case
-https://www.etsy.com/listing/1750520225/miyoo-a30-case-grip-2-in-1-3d-printed
+- https://www.etsy.com/listing/1752805694/miyoo-a30-custom-front-plate
+- https://www.etsy.com/listing/1750011040/miyoo-a30-micro-handheld-hardshell-case
+- https://www.etsy.com/listing/1750520225/miyoo-a30-case-grip-2-in-1-3d-printed
 - Glass protection https://www.aliexpress.com/item/1005006966172976.html
 - Metal shell www.retrocn.com - https://discord.com/channels/1122515071101309009/1236125116669366363
 
