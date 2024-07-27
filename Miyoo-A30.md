@@ -9,7 +9,7 @@ https://github.com/jimgraygit/ra30/releases/
 https://github.com/shauninman/MinUI/releases
 - Spruce
 https://github.com/tenlevels/spruce/releases/
-1. Wiki - https://discord.com/channels/741895796315914271/1232969624417730630/1264178505931952229
+- 1. Wiki - https://discord.com/channels/741895796315914271/1232969624417730630/1264178505931952229
 - BTN
 https://github.com/Rparadise-Team/BTN/releases/
 
