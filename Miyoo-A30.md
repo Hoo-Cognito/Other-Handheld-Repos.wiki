@@ -35,15 +35,16 @@ Software
 
 - Pico-8 wrapper - https://github.com/Ninoh-FOX/Pico8-Miyoo-A30
 
-Mods and Accessoires
+Mods and Accessoires (Always suggest getting stl's and homeprint)
 -
 
-- https://www.etsy.com/listing/1752805694/miyoo-a30-custom-front-plate
-- https://www.etsy.com/listing/1750011040/miyoo-a30-micro-handheld-hardshell-case
-- https://www.etsy.com/listing/1750520225/miyoo-a30-case-grip-2-in-1-3d-printed
-- Glass protection https://www.aliexpress.com/item/1005006966172976.html
-- Metal shell www.retrocn.com - https://discord.com/channels/1122515071101309009/1236125116669366363
-
+- Front-plates - https://www.etsy.com/listing/1752805694/miyoo-a30-custom-front-plate
+- Hardshell case - https://www.etsy.com/listing/1750011040/miyoo-a30-micro-handheld-hardshell-case
+- Case grip - https://www.etsy.com/listing/1750520225/miyoo-a30-case-grip-2-in-1-3d-printed
+- Front-plates - https://www.keepretro.com/products/carbon-fiber-panel-for-miyoo-a30?variant=44707671015586
+- Glass protection - https://www.aliexpress.com/item/1005006966172976.html
+- Metal shell - www.retrocn.com - https://discord.com/channels/1122515071101309009/1236125116669366363
+- Sticker+buttons - https://www.etsy.com/listing/1750354676/
 
 Tips/ Tricks and more...
 -
