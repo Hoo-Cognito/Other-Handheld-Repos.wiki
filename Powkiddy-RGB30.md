@@ -28,6 +28,8 @@ K-Silver Hall joycons - https://www.aliexpress.com/item/3256806311943893.html
 
 Ginfull halls - https://www.aliexpress.us/item/3256806776594565.html
 
+https://github.com/ide/usb-c-to-c-power-mod
+
 
 Software
 -
