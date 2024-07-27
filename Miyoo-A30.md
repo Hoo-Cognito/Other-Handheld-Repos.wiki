@@ -37,7 +37,7 @@ Software
 
 - More Apps - https://github.com/Ninoh-FOX?tab=repositories&q=a30&type=&language=&sort=
 
-Mods and Accessoires (Always suggest getting stl's and homeprint)
+Mods and Accessoires (_Always suggest getting stl's and homeprint_)
 -
 
 - Front-plates - https://www.etsy.com/listing/1752805694/miyoo-a30-custom-front-plate
