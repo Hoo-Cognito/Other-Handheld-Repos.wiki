@@ -29,11 +29,13 @@ Guide: Flash img to empty SD. Let it run its course. Screen will slowly be fille
 
 Software
 -
-- Apps, tools etc./ made by @Steward https://github.com/steward-fu/website/releases?q=a30&expanded=true
+- Apps, , drastic, tools etc./ made by @Steward https://github.com/steward-fu/website/releases?q=a30&expanded=true
 
 - Music Player @Ninoh-Fox https://github.com/Ninoh-FOX/GMU_miyoo_a30
 
 - Pico-8 wrapper - https://github.com/Ninoh-FOX/Pico8-Miyoo-A30
+
+- More Apps - https://github.com/Ninoh-FOX?tab=repositories&q=a30&type=&language=&sort=
 
 Mods and Accessoires (Always suggest getting stl's and homeprint)
 -
