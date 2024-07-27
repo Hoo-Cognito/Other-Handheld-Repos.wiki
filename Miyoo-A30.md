@@ -18,7 +18,7 @@ Firmware
 
 Direct Links: (Their site is slow)
 - Miyoo A30 - https://mega.nz/folder/EXlCQRxK#ClK1FZKtMhUqArx3oWUlBA
-- Miyoo A30 FM - https://mega.nz/folder/oOE1RIRK#ny8vRYs_9YOzIdirhWGYTg
+- Miyoo A30 latest FW - https://app.sugarsync.com/iris/wf/D4978471_09235444_6392603
 
 Alternative link: 
 - [Miyoo A30 FW-0427](https://github.com/Hoo-Cognito/Other-Handheld-Repos/releases/download/v.1.0/Miyoo.A30.FW-0427.zip) First batch
