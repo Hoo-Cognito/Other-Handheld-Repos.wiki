@@ -40,9 +40,9 @@ Theme (miniUI style) - https://github.com/Vidnez/MinUArk
 
 Syncthing - https://www.reddit.com/r/SBCGaming/comments/17cjs6c/yes_you_can_sync_your_rg353v_saves_with_arkos_as/?rdt=56104
 
-Bezels - https://github.com/gonejack/rgb30 - 
+Bezels/ overlays - https://github.com/gonejack/rgb30 - 
 https://github.com/gonejack/rgb30/tree/main/RGB30
-https://drive.google.com/drive/folders/12_xMTq8ua6frIfI55ckGIss8T_BRPc7k
+https://drive.google.com/drive/folders/12_xMTq8ua6frIfI55ckGIss8T_BRPc7k - https://github.com/drkhrse/drkhrse_bezels_rgb30 - https://github.com/Jeltr0n/Retro-Overlays
 
 Accessoires
 -
