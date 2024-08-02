@@ -59,3 +59,5 @@ Tips/ Tricks and more...
 - 353 membranes fit after cutting excess off
 
 - Neither Gulikit or K-silver Hall joysticks works in the A30
+
+- Only 2-ringed 3.5mm headphones work (mic-capable wireds and powerful standalone dac's wont)
