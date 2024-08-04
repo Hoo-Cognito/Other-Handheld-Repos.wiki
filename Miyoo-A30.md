@@ -27,14 +27,13 @@ Alternative link:
 
 Unbrick:
 https://github.com/steward-fu/website/releases/download/miyoo-a30/unbric_sd_image_20240402.7z
-Guide: Flash img to empty SD. Let it run its course. Screen will slowly be filled with static noise. Once done put clean FW img on formatted card and reflash FW.
 
 
 Guides
 -
 
-- Upgrade FW: Put FW on root of SD. Plug handheld into power, press power. Red rocket will appear. Let device update, takes a couple of minutes.
-- Unbrick-Guide: Flash img to empty SD. Let it run its course. Screen will slowly be filled with static noise. Once done put clean FW img on formatted card and reflash FW.
+- Upgrade FW: Put FW on root of SD (FAT32). Insert SD into device, Plug power cable into handheld, press power. Red rocket will appear. Let device update, takes a couple of minutes.
+- Unbrick: Flash img to empty SD. Let it run its course. Screen will slowly be filled with static noise. Once done put clean FW img on formatted card and reflash FW.
 
 
 Software
