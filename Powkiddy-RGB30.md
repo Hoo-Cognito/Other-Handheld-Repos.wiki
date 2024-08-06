@@ -1,4 +1,4 @@
-OS/UI/CFW
+OS/UI/CFE (CFW)
 -
 
 - ArkOS - https://github.com/christianhaitian/arkos/releases
