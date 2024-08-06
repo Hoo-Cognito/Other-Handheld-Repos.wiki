@@ -1,7 +1,7 @@
 - Purchase link
 https://www.aliexpress.us/item/3256806688793058.html
 
-OS/UI
+OS/UI/CFE
 -
 - RA30 RetroArch overhaul
 https://github.com/jimgraygit/ra30/releases/
