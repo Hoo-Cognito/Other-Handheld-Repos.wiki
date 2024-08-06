@@ -31,6 +31,9 @@ https://github.com/haoict/SimpleTerminal/releases/tag/1.4.0-trimui-smart-pro
 TSP - Stick calibration - 
 https://github.com/Jpe230/Trimui_Smart_Pro-JoyCalibration
 
+Ports - 
+https://github.com/cobaltgit/TrimUI-Ports
+
 Ten Levels Noir Theme -
 https://drive.google.com/file/d/1ePGaDJJ4XcLpUJ8toyo1553HuslARGUP/
 
