@@ -30,6 +30,8 @@ Ginfull halls - https://www.aliexpress.us/item/3256806776594565.html
 
 https://github.com/ide/usb-c-to-c-power-mod
 
+Track ball - https://www.youtube.com/watch?v=_8OcLIkfqIw
+
 
 Software
 -
