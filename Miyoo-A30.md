@@ -8,7 +8,7 @@ https://github.com/jimgraygit/ra30/releases/
 - MinUI
 https://github.com/shauninman/MinUI/releases
 - Spruce
-https://github.com/tenlevels/spruce/releases/ - [Wiki](https://github.com/tenlevels/spruce/wiki)
+https://github.com/spruceUI/spruceOS/ - [Wiki](https://github.com/spruceUI/spruceOS/wiki)
 - BTN
 https://github.com/Rparadise-Team/BTN/releases/
 
