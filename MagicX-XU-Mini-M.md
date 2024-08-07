@@ -8,3 +8,8 @@ https://github.com/game-de-it/XU_MINI_M
 
 Stock files
 https://github.com/game-de-it/XU_MINI_M/releases/tag/XU_MINI_M_StockOS
+
+
+Tips/tricks
+-
+Confirmed wi-fi dongle setup - https://www.amazon.com/dp/B07PB1X4CN - https://www.aliexpress.us/item/1005006466530023.html
