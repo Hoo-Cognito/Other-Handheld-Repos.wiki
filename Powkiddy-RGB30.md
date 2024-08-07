@@ -20,7 +20,7 @@ Haptic "Vibration" motor for RGB30 (10x3mm) (ArkOS only) - https://www.amazon.co
 
 Speakers (1524 1w8r) - https://www.aliexpress.us/item/3256804915693749.html - Oled https://www.aliexpress.us/item/3256805485422313.html
 
-LED PCB - https://ocelo465.booth.pm/items/5577578
+LED PCB - https://www.youtube.com/watch?v=XHWmkLmKqS0
 
 RG350M Membrane and d-pad (conductive plastic, write in comment for order) - https://www.aliexpress.us/item/3256806487753906.html
 
