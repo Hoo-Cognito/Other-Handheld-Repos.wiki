@@ -56,6 +56,7 @@ Mods and Accessoires (_Always suggest getting stl's and homeprint_)
 - Case grip - https://www.etsy.com/listing/1750520225/miyoo-a30-case-grip-2-in-1-3d-printed
 - Front-plates - https://www.keepretro.com/products/carbon-fiber-panel-for-miyoo-a30?variant=44707671015586
 - Glass protection - https://www.aliexpress.com/item/1005006966172976.html
+https://www.aliexpress.com/item/1005007188995259.html
 - Metal shell - www.retrocn.com - https://discord.com/channels/1122515071101309009/1236125116669366363
 - Sticker+buttons - https://www.etsy.com/listing/1750354676/
 
