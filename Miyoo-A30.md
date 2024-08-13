@@ -7,6 +7,8 @@ OS/UI/CFE (CFW)
 https://github.com/jimgraygit/ra30/releases/
 - MinUI
 https://github.com/shauninman/MinUI/releases
+- MyMinUI (MinUI fork)
+https://github.com/Turro75/MyMinUI/releases/tag/MiyooA30_first_release
 - Spruce
 https://github.com/spruceUI/spruceOS/ - [Wiki](https://github.com/spruceUI/spruceOS/wiki)
 - Spruce light edition
