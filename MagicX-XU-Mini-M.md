@@ -6,7 +6,7 @@ OS/UI/CFE (CFW)
 PlumOS
 https://github.com/game-de-it/XU_MINI_M
 theme for plum
-https://github.com/GHROTIC/art-book-next-retrogirls-es/releases/tag/plumos.beta.1
+https://github.com/GHROTIC/art-book-next-retrogirls-es/releases
 
 Stock files
 https://github.com/game-de-it/XU_MINI_M/releases/tag/XU_MINI_M_StockOS
