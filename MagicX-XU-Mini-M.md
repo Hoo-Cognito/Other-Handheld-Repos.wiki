@@ -17,3 +17,6 @@ Tips/tricks
 Confirmed wi-fi dongle setup - https://www.amazon.com/dp/B07PB1X4CN - https://www.aliexpress.us/item/1005006466530023.html
 
 (180 degree angle https://www.amazon.com/Duttek-Degree-Adapter-Working-Indicator/dp/B0C9Z8YLX5)
+
+STL buttons
+https://www.thingiverse.com/thing:6732192/files
