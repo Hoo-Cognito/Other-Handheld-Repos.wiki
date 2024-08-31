@@ -28,6 +28,9 @@ Software
 Tubexplorer - 
 https://github.com/jukaLang/tubeexplorer/releases
 
+Screenscraper - 
+https://github.com/anibaldeboni/screech
+
 Terminal -
 https://github.com/haoict/SimpleTerminal/releases/tag/1.4.0-trimui-smart-pro
 
