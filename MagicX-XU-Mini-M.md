@@ -22,7 +22,7 @@ Confirmed wi-fi dongle setup - https://www.amazon.com/dp/B07PB1X4CN - https://ww
 (180 degree angle https://www.amazon.com/Duttek-Degree-Adapter-Working-Indicator/dp/B0C9Z8YLX5)
 
 Portmaster
-https://github.com/ryanmsartor/XU-Mini-M-MinUI-Extra-Paks
+https://github.com/ryanmsartor/XU-Mini-M-Custom-MinUI-Paks
 
 STL buttons
 https://www.thingiverse.com/thing:6732192/files
