@@ -56,13 +56,16 @@ Mods and Accessoires (_Always suggest getting stl's and homeprint_)
 - Front-plates - https://www.etsy.com/listing/1752805694/miyoo-a30-custom-front-plate
 https://makerworld.com/en/models/587519#profileId-508725
 https://cults3d.com/en/3d-model/game/miyoo-a30-faceplate
+- faceplate + buttons - https://makerworld.com/en/models/585622
 - Hardshell case - https://www.etsy.com/listing/1750011040/miyoo-a30-micro-handheld-hardshell-case
 - Case grip - https://www.etsy.com/listing/1750520225/miyoo-a30-case-grip-2-in-1-3d-printed
+https://www.thingiverse.com/thing:6806481
 - Front-plates - https://www.keepretro.com/products/carbon-fiber-panel-for-miyoo-a30?variant=44707671015586
 - Glass protection - https://www.aliexpress.com/item/1005006966172976.html
 https://www.aliexpress.com/item/1005007188995259.html
 - Metal shell - www.retrocn.com - https://discord.com/channels/1122515071101309009/1236125116669366363
 - Sticker+buttons - https://www.etsy.com/listing/1750354676/
+- Lanyard Loop - https://www.printables.com/model/979935-miyoo-a30-lanyard-loop-mod-led-shroud-cover
 
 Tips/ Tricks and more...
 -
