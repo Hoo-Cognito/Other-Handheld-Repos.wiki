@@ -50,6 +50,8 @@ Software
 
 - More Apps - https://github.com/Ninoh-FOX?tab=repositories&q=a30&type=&language=&sort=
 
+- Even more Apps - https://github.com/ryanmsartor/A30-Custom-MinUI-Paks
+
 Mods and Accessoires (_Always suggest getting stl's and homeprint_)
 -
 
