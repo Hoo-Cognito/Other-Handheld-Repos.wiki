@@ -7,7 +7,7 @@ https://www.aliexpress.us/item/3256806688793058.html
 
 OS/UI/CFE (CFW)
 -
-- https://github.com/spruceUI/sprigUI
+- SprigUI https://github.com/spruceUI/sprigUI
 
 Firmware
 -
