@@ -7,4 +7,6 @@ Powkiddy RGB30 - https://github.com/Hoo-Cognito/Other-Handheld-Repos/wiki/Powkid
 
 Miyoo A30 - https://github.com/Hoo-Cognito/Other-Handheld-Repos/wiki/Miyoo-A30
 
+Miyoo Flip - https://github.com/Hoo-Cognito/Other-Handheld-Repos/wiki/Miyoo-Flip
+
 MagicX XU Mini M - https://github.com/Hoo-Cognito/Other-Handheld-Repos/wiki/MagicX-XU-Mini-M
